@@ -15,12 +15,30 @@ export default function LoginPage() {
     setIsLoading(true);
     setError('');
     
-    // Simulate API call for now. You can replace this with actual authentication logic.
-    setTimeout(() => {
+    try {
+      const response = await fetch('/api/essl/auth/login-api', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ empCode, password }),
+      });
+
+      const data = await response.json();
+
+      if (data.success) {
+        // Success! The cookie is set by the server.
+        router.push('/');
+        router.refresh(); // Refresh to update middleware state
+      } else {
+        setError(data.error || 'Login failed. Please check your credentials.');
+      }
+    } catch (err) {
+      setError('An error occurred. Please try again later.');
+      console.error('Login error:', err);
+    } finally {
       setIsLoading(false);
-      // For demonstration, login is successful
-      router.push('/');
-    }, 1500);
+    }
   };
 
   return (
