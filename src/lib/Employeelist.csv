@@ -1,0 +1,485 @@
+EmployeeCode,EmployeeName,DeviceCode,Company,Department,SubDepartment,Division,Location,Designation,Grade,Team,Category,EmploymentType,Gender,DOJ,DOC,CardNumber,ShiftRoaster,Status,DOR,ApplyDeviceExpiryRule,ExpiryStartDate,ExpiryEndDate,VerificationType
+1,1,1,Default,Default,,,,,,,Default,Permanent,Male,1/1/1900,1/1/1900,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+101,Pradeep Tailor,101,LMC,Sales,,,Rohtak Showroom,Accounts Manager,,Mahindra,Default,Permanent,Male,4/1/2018,4/1/2018,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+102,Yogesh,102,LMC,Sales,,,Rohtak Showroom,Account Executive,,Mahindra,Default,Permanent,Male,5/11/2023,5/11/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+103,Sunil Budhwar,103,LMC,Sales,,,Rohtak Showroom,IT Manager,,Mahindra,Default,Permanent,Male,4/24/2019,4/24/2019,6778809,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+109,Sunny,109,LMC,Sales,,,Rohtak Showroom,Accounts Executive,,Mahindra,Default,Permanent,Male,4/13/2022,4/13/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+110,Vishesh malik,110,LMC,Sales,,,Rohtak Showroom,DEM,,Mahindra,Default,Permanent,Male,7/18/2022,7/18/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+111,Anand,111,LMC,Sales,,,Rohtak Showroom,Senior Sales Consultant,,Mahindra,Default,Permanent,Male,6/4/2015,6/4/2015,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+112,Rocky,112,LMC,Sales,,,Rohtak Showroom,Sales Manager,,Mahindra,Default,Permanent,Male,5/10/2023,5/10/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+115,Happy dalal,115,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,2/19/2024,2/19/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+116,Parveen Jangra,116,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,2/6/2024,2/6/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+123,Manjeet Kaur,123,LMC,Sales,,,Rohtak Showroom,Customer Relationship Executive,,Mahindra,Default,Permanent,Female,2/26/2024,2/26/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+125,Harshit,125,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,3/14/2023,3/14/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+126,kashish singh,126,LMC,Sales,,,Rohtak Showroom,EDP Manager,,Mahindra,Default,Permanent,Female,12/1/2020,12/1/2020,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+128,parveen kumar,128,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,9/9/2022,9/9/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+129,Rajat Chugh,129,LMC,Sales,,,Rohtak Showroom,Insurance Executive,,Mahindra,Default,Permanent,Male,9/12/2022,9/12/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+132,Neeraj,132,Honda,Sales,,,Rohtak Showroom,Sales Champion,,Honda,Default,Permanent,Male,1/1/2018,1/1/2018,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+133,mahesh,133,Honda,Sales,,,Rohtak Showroom,Sales Champion,,Honda,Default,Permanent,Male,4/1/2012,4/1/2012,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+135,Arun,135,Honda,Sales,,,Rohtak Showroom,Sales Champion,,Honda,Default,Permanent,Male,8/16/2023,8/16/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+136,ravi,136,Honda,Sales,,,Rohtak Showroom,Billing Executive,,Honda,Default,Permanent,Male,2/10/2022,2/10/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+137,jitender nandal,137,Honda,Sales,,,Rohtak Showroom,Sales Manager,,Honda,Default,Permanent,Male,3/1/2016,3/1/2016,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+138,sanjay,138,Honda,Sales,,,Rohtak Showroom,PDI,,Honda,Default,Permanent,Male,8/1/2018,8/1/2018,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+139,Sahil,139,Honda,Sales,,,Rohtak Showroom,Sales Champion,,Honda,Default,Permanent,Male,8/1/2022,8/1/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+140,Suraj,140,Honda,Sales,,,Rohtak Showroom,PDI Helper,,Honda,Default,Permanent,Male,9/4/2023,9/4/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+143,Rahul,143,LMC,Sales,,,Rohtak Showroom,IT Executive,,Mahindra,Default,Permanent,Male,2/5/2020,2/5/2020,5573898,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+147,sanjay verma,147,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,12/30/2022,12/30/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+148,Jagneetkaur,148,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,7/12/2023,7/12/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+155,manjeet,155,LMC,Sales,,,Rohtak Showroom,Insurance Manager,,Mahindra,Default,Permanent,Male,6/1/2013,6/1/2013,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+159,simla devi,159,LMC,Sales,,,Rohtak Showroom,Legal & Admin Incharge,,Mahindra,Default,Permanent,Male,4/1/2011,4/1/2011,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+161,vikas garg,161,Honda,Service,,,Rohtak Workshop,Service Manager,,Honda,Default,Permanent,Male,6/1/2022,6/1/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+163,chirag,163,Honda,Service,,,Rohtak Workshop,Service Advisor,,Honda,Default,Permanent,Male,9/1/2023,9/1/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+167,Parmod,167,Honda,Service,,,Garhi Bohar ,Service Advisor,,Honda,Default,Permanent,Male,12/16/2024,12/16/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+169,Rohit,169,Honda,Service,,,Rohtak Workshop,Technician,,Honda,Default,Permanent,Male,6/2/2022,6/2/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+170,raveen,170,Honda,Service,,,Rohtak Workshop,Billing Executive,,Honda,Default,Permanent,Male,6/9/2023,6/9/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+171,sanjay,171,Honda,Service,,,Rohtak Workshop,Technician,,Honda,Default,Permanent,Male,12/28/2021,12/28/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+172,parveen,172,Honda,Service,,,Rohtak Workshop,Technician,,Honda,Default,Permanent,Male,8/11/2022,8/11/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+174,mahesh,174,Honda,Service,,,Rohtak Workshop,Service Advisor,,Honda,Default,Permanent,Male,1/27/2024,1/27/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+175,rahul,175,Honda,Sales,,,Rohtak Showroom,Sales Champion,,Honda,Default,Permanent,Male,7/2/2021,7/2/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+177,ritu,177,Honda,Sales,,,Rohtak Showroom,Sales Champion,,Honda,Default,Permanent,Female,12/1/2014,12/1/2014,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+183,sunny,183,LMC,Sales,,,Rohtak Showroom,Exchange Evaluator,,Mahindra,Default,Permanent,Male,9/1/2020,9/1/2020,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+185,Ritu,185,LMC,Sales,,,Rohtak Showroom,EDPExecutive,,Mahindra,Default,Permanent,Female,12/10/2022,12/10/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+186,Deepanshu,186,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,6/14/2021,6/14/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+187,Parth,187,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,4/17/2019,4/17/2019,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+189,Naveen,189,LMC,Sales,,,Rohtak Showroom,Driver,,Mahindra,Default,Permanent,Male,6/1/2022,6/1/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+193,Sumit,193,Honda,Service,,,Jhajjar Chungi,Service Manager,,Honda,Default,Permanent,Male,8/1/2018,8/1/2018,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+195,Monu,195,Honda,Service,,,Jhajjar Chungi,Service Advisor,,Honda,Default,Permanent,Male,9/20/2020,9/22/2020,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+196,Tinku,196,Honda,Service,,,Jhajjar Chungi,Technical Specialist,,Honda,Default,Permanent,Male,5/1/2016,5/1/2016,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+216,mohit,216,LMC,Sales,,,Rohtak Showroom,Account Executive,,Mahindra,Default,Permanent,Male,6/7/2024,6/7/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+235,Mohit,235,Honda,Sales,,,Jhajjar Chungi,Sales Champion,,Honda,Default,Permanent,Male,8/26/2024,8/26/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+236,Surjeet,236,LMC,Sales,,,Rohtak Showroom,Driver,,Mahindra,Default,Permanent,Male,8/19/2024,8/19/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+241,prince,241,LMC,Sales,,,Rohtak Showroom,Software Engineer,,Mahindra,Default,Permanent,Male,9/26/2024,9/26/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+244,Priya,244,LMC,Sales,,,Rohtak Showroom,Receptionist,,Mahindra,Default,Permanent,Female,10/2/2024,10/2/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+247,Saurabh,247,LMC,Sales,,,Rohtak Showroom,Accessory Fitter,,Mahindra,Default,Permanent,Male,11/5/2024,11/5/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+250,Mohit sharma,250,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,11/25/2024,11/25/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+252,Sachin,252,Honda,Sales,,,Rohtak Showroom,Insurance Executive,,Honda,Default,Permanent,Male,12/4/2024,12/4/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+254,Rahul bazzad,254,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,12/5/2024,12/5/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+263,Bhargavi,263,Honda,Service,,,Rohtak Workshop,Customer Relationship Executive,,Honda,Default,Permanent,Female,1/18/2025,1/18/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+265,Govind,265,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,1/15/2025,1/15/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+274,Sanju,274,LMC,Sales,,,Rohtak Showroom,Caretaker,,Mahindra,Default,Permanent,Male,2/26/2025,2/26/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+276,Manjeet Dahiya,276,LMC,Sales,,,Rohtak Showroom,Sales Manager,,Mahindra,Default,Permanent,Male,3/6/2025,3/6/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+277,gaura jain,277,LMC,Sales,,,Rohtak Showroom,Sales Manager,,Mahindra,Default,Permanent,Male,3/21/2025,3/21/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+278,sourabh,278,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,3/10/2025,3/10/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+284,rahul,284,LMC,Sales,,,Rohtak Showroom,Driver,,Mahindra,Default,Permanent,Male,3/20/2025,3/20/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+286,ashutosh,286,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,4/11/2025,4/11/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+287,ROBIN SINDHU,287,LMC,Sales,,,Rohtak Showroom,TD Marshall,,Mahindra,Default,Permanent,Male,4/10/2025,4/10/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+304,Anil,304,MG,Sales,,,Rohtak Showroom,Driver,,MG,Default,Permanent,Male,7/7/2025,7/7/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+310,Dilbag Singh,310,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,8/11/2025,8/11/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+312,Bheesham,312,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,8/1/2025,8/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+314,Divya,314,Honda,Service,,,Rohtak Workshop,CRE,,Honda,Default,Permanent,Female,8/16/2025,8/16/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+316,Sanjay,316,LMC,Sales,,,Rohtak Showroom,Technical head media,,Mahindra,Default,Permanent,Male,8/29/2025,8/29/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+318,Mohit,318,LMC,Sales,,,Rohtak Showroom,Sales Manager,,Mahindra,Default,Permanent,Male,9/1/2025,9/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+319,tannu,319,LMC,Sales,,,Rohtak Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,9/2/2025,9/2/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+327,Yudhvir,327,Honda,Service,,,Rohtak Workshop,Spare Part Manager,,Honda,Default,Permanent,Male,9/22/2025,9/22/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+330,Sunny,330,Honda,Service,,,Jhajjar Chungi,Technician,,Honda,Default,Permanent,Male,10/1/2025,10/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+331,ROHIT,331,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,10/1/2025,10/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+332,DEEPAK,332,LMC,Sales,,,Rohtak Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,9/23/2025,9/23/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+333,BHAWANA,333,LMC,Sales,,,Rohtak Showroom,CX Manager,,Mahindra,Default,Permanent,Female,10/14/2025,10/14/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+334,YOGITA,334,LMC,Sales,,,Rohtak Showroom,Receptionist,,Mahindra,Default,Permanent,Female,10/27/2025,10/27/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+338,Ravi Duhan,338,LMC,Sales,,,Rohtak Showroom,Xmart Manager ,,Mahindra,Default,Permanent,Male,11/5/2025,11/5/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+339,Amit,339,LMC,Sales,,,Rohtak Showroom,Accessory Fitter,,Mahindra,Default,Permanent,Male,11/10/2025,11/10/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+340,sanjay,340,LMC,Sales,,,Rohtak Showroom,Accessory Fitter,,Mahindra,Default,Permanent,Male,11/13/2025,11/13/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+342,Vikash,342,LMC,Sales,,,Rohtak Showroom,RC Incharge,,Mahindra,Default,Permanent,Male,11/4/2025,11/4/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+344,Manish,344,LMC,Sales,,,Rohtak Showroom,Account Executive,,Mahindra,Default,Permanent,Male,11/8/2025,11/8/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+345,Rishant,345,LMC,Sales,,,Rohtak Showroom,Account Executive,,Mahindra,Default,Permanent,Male,11/1/2025,10/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+350,Aaina,350,Honda,Sales,,,Rohtak Showroom,Receptionist,,Honda,Default,Permanent,Female,12/5/2025,12/5/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+351,Umesh,351,LMC,Sales,,,Rohtak Showroom,sc,,Mahindra,Default,Permanent,Male,12/1/2025,12/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+352,Mamta,352,LMC,Service,,,Rohtak Showroom,CRE,,Mahindra,Default,Permanent,Female,12/4/2025,12/4/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+353,Anjali,353,LMC,Sales,,,Rohtak Showroom,Insurance Manager,,Mahindra,Default,Permanent,Female,12/10/2025,12/10/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+354,Anuj,354,LMC,Sales,,,Rohtak Showroom,Electrician,,Mahindra,Default,Permanent,Male,12/15/2025,12/15/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+355,KIRTI MALIK,355,LMC,Sales,,,Rohtak Showroom,CRE,,Mahindra,Default,Permanent,Male,12/12/2025,12/12/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+356,SUMAN,356,LMC,Sales,,,Rohtak Showroom,HR Manager,,Mahindra,Default,Permanent,Male,12/15/2025,12/15/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+357,rahul,357,LMC,Sales,,,Rohtak Showroom,Accessory Fitter,,Mahindra,Default,Permanent,Male,12/11/2025,12/11/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+358,Som,358,Honda,Service,,,Jhajjar Chungi,Technician,,Honda,Default,Permanent,Male,12/18/2025,12/18/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+360,Naveen,360,Honda,Service,,,Rohtak Workshop,Technician,,Honda,Default,Permanent,Male,12/18/2025,12/18/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+361,SOURABH,361,Honda,Service,,,Rohtak Workshop,Technician,,Honda,Default,Permanent,Male,12/17/2025,12/17/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+362,shilpa,362,Honda,Service,,,Rohtak Workshop,CRE,,Honda,Default,Permanent,Male,12/18/2025,12/18/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+363,VIJAY,363,Honda,Service,,,Rohtak Workshop,Service Advisor,,Honda,Default,Permanent,Male,12/20/2025,12/20/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+366,reena,366,LMC,Sales,,,Rohtak Showroom,Accounts Executive,,,Default,Permanent,Male,1/1/2026,1/1/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+369,ankur,369,LMC,Sales,,,Rohtak Showroom,Accessory Fitter,,Mahindra,Default,Permanent,Male,1/6/2026,1/6/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+370,mandeep,370,LMC,Sales,,,Rohtak Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,1/14/2026,1/14/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+371,akash,371,LMC,Sales,,,Rohtak Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,1/19/2026,1/19/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+373,paras,373,LMC,Sales,,,Rohtak Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,1/19/2026,1/19/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+376,vansh,376,LMC,Sales,,,Rohtak Showroom,Software Engineer,,Mahindra,Default,Permanent,Male,1/28/2026,1/28/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+378,MONIKA,378,LMC,Sales,,,Rohtak Showroom,Receptionist,,,Default,Permanent,Male,1/28/2026,1/28/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+379,Abhishek,379,Honda,Sales,,,Jhajjar Chungi,Sales Consultant,,Honda,Default,Permanent,Male,2/2/2026,2/2/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+380,ajay,380,LMC,Sales,,,Rohtak Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,2/13/2026,2/13/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+381,anil,381,LMC,Sales,,,Rohtak Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,2/17/2026,2/17/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+382,Shubham,382,Honda,Service,,,Garhi Bohar ,Parts Incharge,,Honda,Default,Permanent,Male,2/10/2026,2/10/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+383,RAHUL,383,LMC,Sales,,,Rohtak Showroom,Receptionist,,Mahindra,Default,Permanent,Male,2/16/2026,2/16/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+384,SURAJ,384,LMC,Service,,,Rohtak Showroom,Driver,,Mahindra,Default,Permanent,Male,2/16/2026,2/16/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+385,megha,385,LMC,Sales,,,Rohtak Showroom,Customer Relationship Executive,,Mahindra,Default,Permanent,Male,2/20/2026,2/20/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+386,govind,386,LMC,Sales,,,Rohtak Showroom,Account Executive,,Mahindra,Default,Permanent,Male,2/20/2026,2/20/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+387,RACHIT,387,LMC,Sales,,,Rohtak Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,2/23/2026,2/23/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+388,BHANUJ,388,LMC,Sales,,,Rohtak Showroom,EDPExecutive,,Mahindra,Default,Permanent,Male,3/1/2026,3/1/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+389,Neeraj,389,LMC,Sales,,,Rohtak Showroom,General Sales Manager,,Mahindra,Default,Permanent,Male,1/1/1900,1/1/1900,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+390,Khusbhu,390,LMC,Sales,,,Rohtak Showroom,CRE,,Mahindra,Default,Permanent,Male,3/16/2026,3/16/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+391,Rohit,391,LMC,Sales,,,Rohtak Showroom,Sales Consultant,,,Default,Permanent,Male,3/15/2026,3/15/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+392,Arun Deswal,392,LMC,Sales,,,Rohtak Showroom,HR Executive,,Mahindra,Default,Permanent,Male,3/19/2026,3/19/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+393,Azad,393,Honda,Service,,,Rohtak Showroom,Technician,,Honda,Default,Permanent,Male,3/5/2026,3/5/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+394,Naveen,394,Honda,Service,,,Rohtak Showroom,Parts Incharge,,Honda,Default,Permanent,Male,3/20/2026,3/20/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+395,Ankush,395,Honda,Service,,,Garhi Bohar ,Mechanic,,Honda,Default,Permanent,Male,3/19/2026,3/19/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+396,SACHIN,396,Honda,Service,,,Rohtak Showroom,Washing Boy,,Honda,Default,Permanent,Male,3/25/2026,3/25/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+397,purnima,397,LMC,Sales,,,Rohtak Showroom,CRE,,Mahindra,Default,Permanent,Male,3/23/2026,3/23/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+398,Garima,398,Honda,Sales,,,Rohtak Showroom,Insurance Executive,,Honda,Default,Permanent,Female,4/1/2026,4/1/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+400,abhishek,400,LMC,Sales,,,Rohtak Showroom,Accessory Fitter,,Mahindra,Default,Permanent,Male,4/1/2026,4/1/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+401,Anamika,401,Honda,Service,,,Rohtak Showroom,Customer Relationship Executive,,Honda,Default,Permanent,Male,4/1/2026,4/1/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+402,Payal,402,LMC,Sales,,,Rohtak Showroom,Sales Consultant,,Mahindra,Default,Permanent,Female,4/7/2026,4/7/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+403,Skand,403,LMC,Sales,,,Rohtak Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,4/13/2026,4/13/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+404,Sandeep,404,LMC,Sales,,,Rohtak Showroom,Cashier,,Mahindra,Default,Permanent,Male,4/13/2026,4/13/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+405,Tushar,405,LMC,Sales,,,Rohtak Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,4/20/2026,4/20/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+406,Rajpal,406,LMC,Sales,,,Rohtak Showroom,Driver,,Mahindra,Default,Permanent,Male,4/14/2026,4/14/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+407,Amit,407,LMC,Sales,,,Rohtak Showroom,Driver,,Mahindra,Default,Permanent,Male,5/17/2026,5/17/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+408,Mehtab,408,Honda,Service,,,Rohtak Showroom,Floor Supervisor,,Honda,Default,Permanent,Male,4/13/2026,4/13/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+409,ISHA,409,Honda,Service,,,Rohtak Showroom,Service Advisor,,Honda,Default,Permanent,Male,4/21/2026,4/21/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+410,Mahesh,410,Default,Default,,,,,,,Default,Permanent,Male,1/1/1900,1/1/1900,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+411,Parveen,411,Default,Default,,,,,,,Default,Permanent,Male,1/1/1900,1/1/1900,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+502,Kapil,502,LMC,Sales,,,LMM Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,12/20/2023,12/20/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+504,Rahul,504,LMC,Sales,,,LMM Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,1/11/2024,1/11/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+505,Sahab,505,LMC,Sales,,,LMM Showroom,Mechanic,,Mahindra,Default,Permanent,Male,2/6/2024,2/6/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+511,Pardeep,511,LMC,Sales,,,LMM Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,9/12/2024,9/12/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+512,Anil,512,LMC,Sales,,,LMM Showroom,Sales Manager,,Mahindra,Default,Permanent,Male,9/3/2024,9/3/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+513,Swati,513,LMC,Sales,,,LMM Showroom,Reception Cum Billing Coordinator ,,Mahindra,Default,Permanent,Male,11/5/2024,11/5/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+514,RaviRam,514,LMC,Sales,,,LMM Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,12/13/2024,12/13/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+516,Upender,516,LMC,Sales,,,LMM Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,9/2/2025,9/2/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+517,Reena,517,LMC,Sales,,,LMM Showroom,Receptionist,,Mahindra,Default,Permanent,Male,4/1/2026,4/1/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+518,Kashish,518,LMC,Sales,,,LMM Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,4/13/2026,4/13/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+519,Dinesh,519,LMC,Sales,,,LMM Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,4/13/2026,4/13/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+520,Sachin,520,LMC,Sales,,,LMM Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,4/20/2026,4/20/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+701,Vinod,701,LMC,Service,,,Rohtak Workshop,General Service Manager,,Mahindra,Default,Permanent,Male,10/1/2010,10/1/2010,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+704,Anup,704,LMC,Service,,,Rohtak Workshop,Cashier,,Mahindra,Default,Permanent,Male,5/13/2016,5/13/2016,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+705,Sumit,705,LMC,Service,,,Rohtak Workshop,PDI,,Mahindra,Default,Permanent,Male,6/10/2019,6/10/2019,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+706,Sandeep sharma,706,LMC,Service,,,Rohtak Workshop,Warranty Manager,,Mahindra,Default,Permanent,Male,5/15/2023,5/15/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+707,Ashish,707,LMC,Service,,,Rohtak Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,5/2/2022,5/2/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+711,Man Mohan,711,LMC,Service,,,Rohtak Workshop,Caretaker,,Mahindra,Default,Permanent,Male,3/10/2022,3/10/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+712,Dalbir,712,LMC,Service,,,Rohtak Workshop,Caretaker,,Mahindra,Default,Permanent,Male,1/28/2021,1/28/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+714,Sumit,714,LMC,Service,,,Rohtak Workshop,Cotek,,Mahindra,Default,Permanent,Male,7/1/2017,7/1/2017,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+715,Ramniwas,715,LMC,Service,,,Rohtak Workshop,Parts Incharge,,Mahindra,Default,Permanent,Male,6/5/2011,6/5/2011,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+716,Mahipal,716,LMC,Service,,,Rohtak Workshop,Parts Incharge,,Mahindra,Default,Permanent,Male,2/1/2020,2/1/2020,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+721,Dharmender,721,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,12/4/2018,12/4/2018,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+724,PARAMJEET,724,LMC,Service,,,Rohtak Showroom,Technician  Trainee,,Mahindra,Default,Permanent,Male,1/4/2011,1/4/2011,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+728,Surender,728,LMC,Service,,,Rohtak Workshop,Peon,,Mahindra,Default,Permanent,Male,9/17/2018,9/17/2018,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+729,jagjeet,729,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,3/10/2013,3/10/2013,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+735,kunal,735,LMC,Service,,,Rohtak Workshop,CX Manager,,Mahindra,Default,Permanent,Male,6/19/2023,6/19/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+736,parshotam,736,LMC,Service,,,Rohtak Workshop,Sweeper,,Mahindra,Default,Permanent,Male,7/22/2022,7/22/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+738,Parveen,738,LMC,Service,,,Rohtak Workshop,Sweeper,,Mahindra,Default,Permanent,Male,9/5/2022,9/5/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+739,Bijender,739,LMC,Service,,,Rohtak Workshop,Sweeper,,Mahindra,Default,Permanent,Male,11/22/2023,11/22/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+740,Rajinder,740,LMC,Service,,,Rohtak Workshop,Painter,,Mahindra,Default,Permanent,Male,1/10/2015,1/10/2015,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+741,Vikas,741,LMC,Service,,,Rohtak Workshop,Painter,,Mahindra,Default,Permanent,Male,10/1/2023,10/1/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+743,om parkash,743,LMC,Service,,,Rohtak Workshop,Painter,,Mahindra,Default,Permanent,Male,12/1/2015,12/1/2015,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+744,Mangal,744,LMC,Service,,,Rohtak Workshop,Painter,,Mahindra,Default,Permanent,Male,12/1/2015,12/1/2015,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+747,Ankush,747,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,10/17/2022,10/17/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+750,subhash,750,LMC,Service,,,Rohtak Workshop,Denter,,Mahindra,Default,Permanent,Male,5/23/2022,5/23/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+752,Amit,752,LMC,Service,,,Rohtak Workshop,Denter,,Mahindra,Default,Permanent,Male,2/3/2014,2/3/2014,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+753,Rakesh,753,LMC,Service,,,Rohtak Workshop,Denter,,Mahindra,Default,Permanent,Male,12/1/2013,12/1/2013,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+754,Satender,754,LMC,Service,,,Rohtak Workshop,Electrician,,Mahindra,Default,Permanent,Male,12/5/2022,12/5/2022,,,Resigned,11/1/2025,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+756,Ravinder,756,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,4/3/2011,4/3/2011,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+757,Harsh,757,LMC,Service,,,Rohtak Workshop,Electrician,,Mahindra,Default,Permanent,Male,7/8/2023,7/8/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+759,Rakesh,759,LMC,Service,,,Rohtak Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,9/15/2021,9/15/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+760,Krishan,760,LMC,Service,,,Rohtak Workshop,Service Manager,,Mahindra,Default,Permanent,Male,11/1/2011,11/1/2011,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+762,Rohit,762,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,1/5/2024,1/5/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+763,Jagjeet,763,LMC,Service,,,Rohtak Workshop,Technical Specialist,,Mahindra,Default,Permanent,Male,9/22/2023,9/22/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+765,Raman,765,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,2/10/2022,2/10/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+766,Bijender,766,LMC,Service,,,Rohtak Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,8/10/2010,8/10/2010,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+768,Deepak,768,LMC,Service,,,Rohtak Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,10/18/2021,10/18/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+771,Sombir,771,LMC,Service,,,Rohtak Workshop,Washing Supervisor,,Mahindra,Default,Permanent,Male,1/15/2011,1/15/2011,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+772,Pardeep,772,LMC,Service,,,Rohtak Workshop,Washing Supervisor,,Mahindra,Default,Permanent,Male,3/14/2023,3/14/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+773,Rahul,773,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,10/15/2019,10/15/2019,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+775,Vinod,775,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,5/22/2023,5/22/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+778,Sunehra,778,LMC,Service,,,Rohtak Workshop,Driver,,Mahindra,Default,Permanent,Male,1/19/2024,1/19/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+779,Raj kumar,779,LMC,Service,,,Rohtak Workshop,Electrician,,Mahindra,Default,Permanent,Male,6/15/2022,6/15/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+780,Ranbir,780,LMC,Service,,,Rohtak Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,5/4/2022,5/4/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+783,Banti,783,LMC,Service,,,Rohtak Workshop,Electrician,,Mahindra,Default,Permanent,Male,9/1/2021,9/1/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+785,Twinkle,785,LMC,Service,,,Rohtak Workshop,Customer Relationship Manager,,Mahindra,Default,Permanent,Male,3/27/2023,3/27/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+792,SONUKUMAR,792,LMC,Service,,,Rohtak Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,4/12/2024,4/12/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+793,Rahul,793,LMC,Service,,,Rohtak Workshop,Bodyshop Advisor,,Mahindra,Default,Permanent,Male,4/1/2024,4/1/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+795,Vikas,795,LMC,Service,,,Rohtak Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,4/12/2024,4/12/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+796,Sagar Singh,796,LMC,Service,,,Rohtak Workshop,Store Helper,,Mahindra,Default,Permanent,Male,4/10/2024,4/10/2024,,,Resigned,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+797,Parveen Kumar,797,LMC,Service,,,Rohtak Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,2/11/2024,2/11/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+798,Kirti,798,LMC,Service,,,Rohtak Workshop,Customer Relationship Executive,,Mahindra,Default,Permanent,Female,5/24/2024,5/24/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+804,Amit,804,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,6/3/2024,6/3/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+806,VIRENDER,806,LMC,Service,,,Rohtak Workshop,Electrician,,Mahindra,Default,Permanent,Male,6/20/2024,6/20/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+811,JITENDER,811,LMC,Service,,,Rohtak Workshop,STORE KEEPER,,Mahindra,Default,Permanent,Male,6/19/2024,6/19/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+813,SUSHIL,813,LMC,Service,,,Rohtak Workshop,Master Job Controlller,,Mahindra,Default,Permanent,Male,6/25/2024,6/25/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+816,naveen,816,LMC,Service,,,Rohtak Workshop,Denter,,Mahindra,Default,Permanent,Male,7/3/2024,7/3/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+817,bittu,817,LMC,Service,,,Rohtak Workshop,Denter,,Mahindra,Default,Permanent,Male,7/3/2024,7/3/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+822,AMIT,822,LMC,Service,,,Rohtak Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,8/21/2024,8/21/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+834,NAVEENKUMAR,834,LMC,Service,,,Rohtak Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,10/11/2024,10/11/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+835,SURESHKUMAR,835,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,10/16/2024,10/16/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+839,JAGJEET,839,LMC,Service,,,Rohtak Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,11/18/2024,11/18/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+853,RINKU,853,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,2/3/2025,2/3/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+856,RAHUL,856,LMC,Service,,,Rohtak Workshop,Trainee Cotek,,Mahindra,Default,Permanent,Male,2/22/2025,2/22/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+857,SAHIL,857,LMC,Service,,,Rohtak Workshop,Denter Bodyshop  ,,Mahindra,Default,Permanent,Male,2/13/2025,2/13/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+865,ARUN,865,LMC,Service,,,Rohtak Workshop,Store Keeper,,Mahindra,Default,Permanent,Male,4/12/2025,4/12/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+866,KUNAL,866,LMC,Service,,,Rohtak Workshop,Billing Executive,,Mahindra,Default,Permanent,Male,4/18/2025,4/18/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+870,Aarti,870,LMC,Sales,,,Rohtak Showroom,Accessory Manager,,Mahindra,Default,Permanent,Female,5/1/2025,5/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+874,VISHAL,874,LMC,Service,,,Rohtak Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,5/5/2025,5/5/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+877,SOMBIR,877,LMC,Service,,,Rohtak Workshop,Floor Supervisor,,Mahindra,Default,Permanent,Male,5/1/2025,5/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+878,RAVI,878,LMC,Service,,,Rohtak Workshop,Denter Bodyshop  ,,,Default,Permanent,Male,5/16/2025,5/16/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+879,SHERKHAN,879,LMC,Service,,,Rohtak Workshop,Storekeeper,,,Default,Permanent,Male,5/28/2025,5/28/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+880,JAI BHAGWAN,880,LMC,Service,,,Rohtak Workshop,Sweeper,,Mahindra,Default,Permanent,Male,6/2/2025,6/2/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+882,AMARDEEP,882,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,6/10/2025,6/10/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+886,SANDEEP,886,LMC,Service,,,Rohtak Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,1/1/1900,1/1/1900,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+887,RAHUL,887,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,1/1/1900,1/1/1900,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+888,AJAY,888,LMC,Service,,,Rohtak Workshop,Electrician,,Mahindra,Default,Permanent,Male,1/1/1900,1/1/1900,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+890,MUKESH,890,LMC,Service,,,Rohtak Workshop,Driver,,Mahindra,Default,Permanent,Male,7/3/2025,7/3/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+891,DINESH,891,LMC,Service,,,Rohtak Workshop,Driver,,Mahindra,Default,Permanent,Male,7/3/2025,7/3/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+893,GAUTAM,893,LMC,Service,,,Rohtak Workshop,Denter,,Mahindra,Default,Permanent,Male,7/8/2025,7/8/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+900,MOHIT,900,LMC,Service,,,Rohtak Workshop,Mechanic,,Mahindra,Default,Permanent,Male,7/28/2025,7/28/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+903,Pardeep,903,LMC,Service,,,Rohtak Workshop,Bodyshop Manager,,Mahindra,Default,Permanent,Male,8/11/2025,8/11/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+904,ADITYA,904,LMC,Service,,,Rohtak Workshop,Trainee Cotek,,Mahindra,Default,Permanent,Male,8/5/2025,8/5/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+905,SUMIT,905,LMC,Service,,,Rohtak Workshop,Denter,,Mahindra,Default,Permanent,Male,8/4/2025,8/4/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+906,Vishnu,906,LMC,Service,,,Rohtak Workshop,Sweeper,,Mahindra,Default,Permanent,Male,3/1/2025,8/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+908,JATIN,908,LMC,Service,,,Rohtak Workshop,Electrician,,Mahindra,Default,Permanent,Male,8/13/2025,8/13/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+910,ROHIT,910,LMC,Service,,,Rohtak Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,9/1/2025,9/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+913,VINOD,913,LMC,Service,,,Rohtak Workshop,Mechanic,,Mahindra,Default,Permanent,Male,9/9/2025,9/9/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+914,ASHUTOSH,914,LMC,Service,,,Rohtak Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,9/22/2025,9/22/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+916,Nitin,916,LMC,Service,,,Rohtak Workshop,Floor Supervisor,,Mahindra,Default,Permanent,Male,7/28/2025,7/28/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+917,JAIVIR,917,LMC,Service,,,Rohtak Workshop,Technical Specialist,,Mahindra,Default,Permanent,Male,10/1/2025,10/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+919,VIKASH,919,LMC,Service,,,Rohtak Workshop,PDI,,Mahindra,Default,Permanent,Male,10/6/2025,10/6/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+921,PARVESH,921,LMC,Service,,,Rohtak Workshop,Bodyshop Electricion,,Mahindra,Default,Permanent,Male,11/14/2025,11/14/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+925,AMIT KUMAR,925,LMC,Service,,,Rohtak Workshop,Washing Boy,,,Default,Permanent,Male,12/8/2025,12/8/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+928,ANKIT SHEEMAR,928,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,12/11/2025,12/11/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+929,ANKIT JOGI,929,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,12/11/2025,12/11/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+931,NITESH,931,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,12/24/2025,12/24/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+932,PARTH,932,LMC,Service,,,Rohtak Workshop,Painter,,Mahindra,Default,Permanent,Male,12/29/2025,12/29/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+933,khushi,933,LMC,Service,,,Rohtak Workshop,CRE Service,,Mahindra,Default,Permanent,Female,1/5/2026,1/5/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+934,RAJESH,934,LMC,Service,,,Rohtak Workshop,Electrician,,Mahindra,Default,Permanent,Male,1/5/2026,1/5/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+935,SACHIN KUMAR,935,LMC,Service,,,Rohtak Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,1/14/2026,1/14/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+936,AMITKUMAR,936,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,1/17/2026,1/17/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+937,SONU,937,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,1/22/2026,1/22/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+938,SUNIL,938,LMC,Service,,,Rohtak Workshop,Parts Incharge,,Mahindra,Default,Permanent,Male,1/23/2026,1/23/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+939,SUMIT,939,LMC,Service,,,Rohtak Workshop,Denter,,Mahindra,Default,Permanent,Male,1/14/2026,1/14/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+940,MOHIT,940,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,1/15/2026,1/15/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+941,MANDEEP,941,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,1/20/2026,1/20/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+942,DEEPAK KUMAR,942,LMC,Service,,,Rohtak Workshop,Denter,,Mahindra,Default,Permanent,Male,1/28/2026,1/28/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+943,SHIV SHANKAR,943,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,2/9/2026,2/9/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+944,NITESH,944,LMC,Service,,,Rohtak Workshop,Denter,,Mahindra,Default,Permanent,Male,1/13/2026,1/13/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+945,HARSHGOSWAMI,945,LMC,Service,,,Rohtak Workshop,Bodyshop Advisor,,Mahindra,Default,Permanent,Male,2/1/2026,2/1/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+946,JITENDER,946,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,2/10/2026,2/10/2026,,,Resigned,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+947,BADAL,947,LMC,Service,,,Rohtak Workshop,Painter,,Mahindra,Default,Permanent,Male,3/9/2026,3/9/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+948,Sunil,948,LMC,Service,,,Rohtak Workshop,Sweeper,,Mahindra,Default,Permanent,Male,3/12/2026,3/12/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+949,AMIT,949,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,3/11/2026,3/11/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+950,SUNIL,950,LMC,Service,,,Rohtak Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,3/16/2026,3/16/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+951,OMBIR,951,LMC,Service,,,Rohtak Workshop,Mechanic,,Mahindra,Default,Permanent,Male,3/17/2026,3/17/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+952,ASHANK SHARMA,952,LMC,Service,,,Rohtak Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,3/13/2026,3/13/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+953,sachin,953,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,3/18/2026,3/18/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+954,Deepak,954,LMC,Service,,,Rohtak Workshop,Spare Part Manager,,Mahindra,Default,Permanent,Male,3/23/2026,3/23/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+955,MUKESH KUMAR,955,LMC,Service,,,Rohtak Workshop,Sweeper,,Mahindra,Default,Permanent,Male,3/30/2026,3/30/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+956,Sunil,956,LMC,Service,,,Rohtak Workshop,Sweeper,,Mahindra,Default,Permanent,Male,4/6/2026,4/6/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+957,Hukam,957,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,4/8/2026,4/8/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+958,AASIF ALI,958,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,3/25/2026,3/25/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+959,MONU,959,LMC,Service,,,Rohtak Workshop,Technician,,Mahindra,Default,Permanent,Male,4/13/2026,4/13/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1201,Siddharth,1201,LMC,Sales,,,Bahadurgarh Showroom,Cashier,,Mahindra,Default,Permanent,Male,12/1/2023,12/1/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1204,Sachin,1204,LMC,Sales,,,Bahadurgarh Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,12/8/2023,12/8/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1207,Sudhir,1207,LMC,Sales,,,Bahadurgarh Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,4/25/2022,4/25/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1208,Tarun,1208,LMC,Sales,,,Bahadurgarh Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,3/4/2024,3/4/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1212,Sanjeet,1212,LMC,Sales,,,Bahadurgarh Showroom,Caretaker,,Mahindra,Default,Permanent,Male,11/1/2018,11/1/2018,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1221,Satbir,1221,LMC,Service,,,Bahadurgarh Workshop,Driver,,Mahindra,Default,Permanent,Male,1/3/2019,1/3/2019,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1223,Priyanka,1223,LMC,Service,,,Bahadurgarh Workshop,Customer Relationship Manager,,Mahindra,Default,Permanent,Female,10/1/2018,10/1/2018,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1224,Hema,1224,LMC,Service,,,Bahadurgarh Workshop,Customer Relationship Executive,,Mahindra,Default,Permanent,Female,4/15/2022,4/15/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1226,Yogesh,1226,LMC,Service,,,Bahadurgarh Workshop,E-Tek,,Mahindra,Default,Permanent,Male,7/10/2023,7/10/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1230,Balraj,1230,LMC,Service,,,Bahadurgarh Workshop,Quality Controller,,Mahindra,Default,Permanent,Male,1/1/2013,1/1/2013,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1233,Rakesh,1233,LMC,Service,,,Bahadurgarh Workshop,Technician,,Mahindra,Default,Permanent,Male,4/11/2022,4/11/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1235,Rakesh,1235,LMC,Service,,,Bahadurgarh Workshop,Technician,,Mahindra,Default,Permanent,Male,8/9/2018,8/9/2018,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1238,Satender,1238,LMC,Service,,,Bahadurgarh Workshop,Caretaker,,Mahindra,Default,Permanent,Male,4/5/2017,4/5/2017,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1242,Samarveer,1242,LMC,Service,,,Bahadurgarh Workshop,Denter,,Mahindra,Default,Permanent,Male,1/8/2013,1/8/2013,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1243,Ravi,1243,LMC,Service,,,Bahadurgarh Workshop,Denter,,Mahindra,Default,Permanent,Male,7/29/2021,7/29/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1245,Sajjan,1245,LMC,Service,,,Bahadurgarh Workshop,Painter,,Mahindra,Default,Permanent,Male,10/15/2019,10/15/2019,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1247,Pardeep,1247,LMC,Service,,,Bahadurgarh Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,1/1/1900,1/1/1900,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1248,Sandeep,1248,LMC,Service,,,Bahadurgarh Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,3/9/2024,3/9/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1250,Rakesh,1250,LMC,Service,,,Bahadurgarh Workshop,Service Manager,,Mahindra,Default,Permanent,Male,3/9/2016,3/9/2016,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1259,Bhawan,1259,LMC,Service,,,Bahadurgarh Workshop,Painter,,Mahindra,Default,Permanent,Male,4/1/2024,4/1/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1261,Sombir,1261,LMC,Service,,,Rohtak Workshop,Caretaker,,,Default,Permanent,Male,1/1/1900,1/1/1900,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1264,Neeraj,1264,LMC,Sales,,,Bahadurgarh Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,4/4/2024,4/4/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1268,Neeraj,1268,LMC,Service,,,Bahadurgarh Workshop,Warranty Manager,,Mahindra,Default,Permanent,Male,4/29/2024,4/29/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1270,Pooja,1270,LMC,Sales,,,Bahadurgarh Showroom,Sales Champion,,Mahindra,Default,Permanent,Female,5/1/2024,5/1/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1272,Pawan,1272,LMC,Service,,,Bahadurgarh Workshop,Technician,,Mahindra,Default,Permanent,Male,5/15/2024,5/15/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1277,Sony,1277,LMC,Service,,,Bahadurgarh Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,6/3/2024,6/3/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1287,Vikas,1287,LMC,Sales,,,Bahadurgarh Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,7/18/2024,7/18/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1288,Parvind,1288,LMC,Sales,,,Bahadurgarh Showroom,Exchange Evaluator,,Mahindra,Default,Permanent,Male,7/18/2024,7/18/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1295,Bittu,1295,LMC,Sales,,,Bahadurgarh Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,9/2/2024,9/2/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1299,Vishu,1299,LMC,Service,,,Bahadurgarh Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,9/4/2024,9/4/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1300,Hariom,1300,LMC,Service,,,Bahadurgarh Workshop,Denter,,Mahindra,Default,Permanent,Male,9/15/2024,9/15/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1301,Sahil,1301,LMC,Service,,,Bahadurgarh Workshop,Electrician Bodyshop ,,Mahindra,Default,Permanent,Male,9/18/2024,9/18/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1304,Mohit,1304,LMC,Service,,,Bahadurgarh Workshop,E-Tek,,Mahindra,Default,Permanent,Male,11/9/2024,11/9/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1308,Dinesh,1308,LMC,Sales,,,Bahadurgarh Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,4/1/2026,4/1/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1310,Narender Singh,1310,LMC,Sales,,,Bahadurgarh Showroom,General Sales Manager,,Mahindra,Default,Permanent,Male,1/6/2025,1/6/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1315,Rahul,1315,LMC,Service,,,Bahadurgarh Workshop,Denter,,Mahindra,Default,Permanent,Male,2/1/2025,2/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1316,Vicky,1316,LMC,Service,,,Bahadurgarh Workshop,Bodyshop Manager,,Mahindra,Default,Permanent,Male,1/27/2025,1/27/2025,,,Resigned,11/1/2025,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1317,Rajesh,1317,LMC,Sales,,,Bahadurgarh Showroom,Corporate Sales Manager ,,Mahindra,Default,Permanent,Male,2/18/2025,2/18/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1318,Manjeet,1318,LMC,Sales,,,Bahadurgarh Showroom,Driver,,Mahindra,Default,Permanent,Male,2/13/2025,2/13/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1324,Sachin,1324,LMC,Service,,,Bahadurgarh Workshop,Technician,,Mahindra,Default,Permanent,Male,4/1/2025,4/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1328,Akshay,1328,LMC,Service,,,Bahadurgarh Workshop,Denter,,Mahindra,Default,Permanent,Male,4/14/2025,4/14/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1329,Naveen,1329,LMC,Service,,,Bahadurgarh Workshop,Denter,,Mahindra,Default,Permanent,Male,4/14/2025,4/14/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1334,Vanshika,1334,LMC,Sales,,,Bahadurgarh Showroom,Sales Champion,,Mahindra,Default,Permanent,Female,5/16/2025,5/16/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1335,Amarjeet,1335,LMC,Service,,,Bahadurgarh Workshop,Mechanic,,Mahindra,Default,Permanent,Male,5/17/2025,5/17/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1349,Sameer,1349,LMC,Service,,,Bahadurgarh Workshop,Technician,,Mahindra,Default,Permanent,Male,7/8/2025,7/8/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1356,Naveen,1356,LMC,Service,,,Bahadurgarh Workshop,Bodyshop Electricion,,Mahindra,Default,Permanent,Male,8/11/2025,8/11/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1360,Naveen,1360,LMC,Service,,,Bahadurgarh Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,8/11/2025,8/11/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1362,Kapil,1362,LMC,Service,,,Bahadurgarh Workshop,Denter Bodyshop  ,,Mahindra,Default,Permanent,Male,9/8/2025,9/8/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1364,Deepak,1364,LMC,Service,,,Bahadurgarh Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,9/1/2025,9/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1365,Ashok,1365,LMC,Service,,,Bahadurgarh Workshop,Mechanic,,Mahindra,Default,Permanent,Male,9/15/2025,9/15/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1375,Ajay,1375,LMC,Service,,,Bahadurgarh Workshop,Quality Controller,,Mahindra,Default,Permanent,Male,10/2/2025,10/2/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1376,Mohit,1376,Default,Default,,,,,,,Default,Permanent,Male,1/1/1900,1/1/1900,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1378,Amanjot,1378,LMC,Sales,,,Bahadurgarh Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,11/1/2025,11/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1379,Dinesh,1379,LMC,Sales,,,Bahadurgarh Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,11/1/2025,11/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1381,Mohit,1381,LMC,Service,,,Bahadurgarh Workshop,Floor Supervisor,,,Default,Permanent,Male,11/1/2025,11/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1382,Gaurav,1382,LMC,Service,,,Bahadurgarh Workshop,Technician,,,Default,Permanent,Male,11/1/2025,11/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1383,Vikas,1383,LMC,Service,,,Bahadurgarh Workshop,Driver,,Mahindra,Default,Permanent,Male,11/6/2025,11/6/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1384,Leena,1384,LMC,Sales,,,Bahadurgarh Showroom,Insurance Executive,,Mahindra,Default,Permanent,Female,11/7/2025,11/7/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1385,Ravi PANCHAL,1385,LMC,Service,,,Bahadurgarh Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,12/1/2025,12/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1388,Yash,1388,LMC,Service,,,Bahadurgarh Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,12/3/2025,12/3/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1389,Kuldeep,1389,LMC,Service,,,Bahadurgarh Workshop,Bodyshop Advisor,,Mahindra,Default,Permanent,Male,12/15/2025,12/15/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1390,Manjeet,1390,LMC,Service,,,Bahadurgarh Workshop,CRE,,Mahindra,Default,Permanent,Male,12/22/2025,12/22/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1393,Gurpreet,1393,LMC,Service,,,Bahadurgarh Workshop,Technician,,Mahindra,Default,Permanent,Male,1/1/2026,1/1/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1394,Naveen,1394,LMC,Service,,,Bahadurgarh Workshop,Floor Supervisor,,Mahindra,Default,Permanent,Male,1/8/2026,1/8/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1398,Kajal,1398,LMC,Service,,,Bahadurgarh Workshop,Customer Relationship Executive,,Mahindra,Default,Permanent,Male,1/19/2026,1/19/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1400,Mintu,1400,LMC,Service,,,Bahadurgarh Workshop,Denter,,Mahindra,Default,Permanent,Male,1/16/2026,1/16/2026,,,Resigned,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1401,Vikas,1401,LMC,Service,,,Bahadurgarh Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,1/7/2026,1/7/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1403,Kishan,1403,LMC,Sales,,,Bahadurgarh Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,1/17/2026,1/17/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1404,Parveen,1404,LMC,Sales,,,Bahadurgarh Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,2/2/2026,2/2/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1405,Anju,1405,LMC,Sales,,,Bahadurgarh Showroom,CX Manager,,Mahindra,Default,Permanent,Male,2/2/2026,2/2/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1406,Rahul,1406,LMC,Service,,,Bahadurgarh Workshop,Cotek,,Mahindra,Default,Permanent,Male,2/11/2026,2/11/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1408,Nilesh,1408,LMC,Service,,,Bahadurgarh Workshop,Service Advisor,,,Default,Permanent,Male,2/18/2026,2/18/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1409,Vikas,1409,LMC,Service,,,Bahadurgarh Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,2/12/2026,2/12/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1410,Himanshu,1410,LMC,Service,,,Bahadurgarh Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,2/13/2026,2/13/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1411,Abhishek,1411,LMC,Service,,,Bahadurgarh Workshop,Floor Supervisor,,Mahindra,Default,Permanent,Male,1/1/1900,1/1/1900,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1412,Kartik,1412,LMC,Service,,,Bahadurgarh Workshop,Washing Supervisor,,Mahindra,Default,Permanent,Male,1/1/1900,1/1/1900,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1413,Sunil,1413,LMC,Sales,,,Bahadurgarh Showroom,Sales Manager,,Mahindra,Default,Permanent,Male,2/12/2026,2/12/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1414,Priya,1414,LMC,Service,,,Bahadurgarh Workshop,CRE Service,,Mahindra,Default,Permanent,Male,2/26/2026,2/26/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1416,Khushi,1416,LMC,Sales,,,Bahadurgarh Showroom,Sales Consultant,,Mahindra,Default,Permanent,Female,3/5/2026,3/5/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1417,Nishant,1417,LMC,Sales,,,Bahadurgarh Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,2/27/2026,2/27/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1419,Sahil,1419,LMC,Sales,,,Rohtak Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,2/28/2026,2/28/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1420,ANJALI,1420,LMC,Sales,,,Bahadurgarh Showroom,Receptionist,,Mahindra,Default,Permanent,Male,3/13/2026,3/13/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1421,Amit,1421,LMC,Service,,,Bahadurgarh Workshop,CX Manager,,Mahindra,Default,Permanent,Male,3/5/2026,3/5/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1422,Anuj,1422,LMC,Service,,,Bahadurgarh Workshop,Mechanic,,,Default,Permanent,Male,3/15/2026,3/15/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1423,MANDEEP,1423,LMC,Sales,,,Bahadurgarh Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,3/12/2026,3/12/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1424,Yogesh,1424,LMC,Sales,,,Bahadurgarh Showroom,Exchange Evaluator,,Mahindra,Default,Permanent,Male,3/30/2026,3/30/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1425,Aakash,1425,LMC,Service,,,Bahadurgarh Workshop,Mechanic,,Mahindra,Default,Permanent,Male,4/3/2026,4/3/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1426,Anil,1426,Default,Default,,,,,,,Default,Permanent,Male,1/1/1900,1/1/1900,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1428,Shivani Rohilla,1428,LMC,Service,,,Bahadurgarh Workshop,CX Manager,,Mahindra,Default,Permanent,Female,4/14/2026,4/14/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1429,GAURAV RAJ,1429,LMC,Sales,,,Bahadurgarh Showroom,Sales Manager,,Mahindra,Default,Permanent,Male,4/14/2026,4/14/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1430,Sameer,1430,LMC,Service,,,Bahadurgarh Workshop,Store Incharge,,Mahindra,Default,Permanent,Male,4/20/2026,4/20/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1431,Saurav,1431,LMC,Service,,,Bahadurgarh Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,4/16/2026,4/16/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1432,Rakhi,1432,LMC,Service,,,Bahadurgarh Workshop,,,Mahindra,Default,Permanent,Male,4/24/2026,4/24/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1433,Amit,1433,Default,Default,,,,,,,Default,Permanent,Male,1/1/1900,1/1/1900,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1715,Sachin,1715,LMC,Service,,,Bahadurgarh Workshop,Sales Champion,,Mahindra,Default,Permanent,Male,3/21/2025,3/21/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1721,SUMER SINGH,1721,LMC,Sales,,,Bahadurgarh SR LMM,Sales Consultant,,Mahindra,Default,Permanent,Male,2/12/2026,2/12/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1722,ROHIT,1722,LMC,Sales,,,Bahadurgarh SR LMM,Sales Consultant,,Mahindra,Default,Permanent,Male,2/16/2026,2/16/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1903,Manjeet,1903,LMC,Sales,,,Jhajjar Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,8/4/2019,8/4/2019,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1904,Azad,1904,LMC,Sales,,,Jhajjar Showroom,Driver,,Mahindra,Default,Permanent,Male,11/4/2019,11/4/2019,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1908,LALIT,1908,LMC,Sales,,,Jhajjar Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,5/29/2023,5/29/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1910,Atithee,1910,LMC,Sales,,,Jhajjar Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,1/4/2024,1/4/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1917,ASHISH,1917,LMC,Sales,,,Jhajjar Showroom,Peon,,Mahindra,Default,Permanent,Male,4/17/2024,4/17/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1919,ASHISH,1919,LMC,Sales,,,Jhajjar Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,6/1/2024,6/1/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1921,rinku,1921,LMC,Sales,,,Jhajjar Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,8/6/2024,8/6/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1925,Sneha,1925,LMC,Sales,,,Jhajjar Showroom,Receptionist,,Mahindra,Default,Permanent,Female,12/20/2024,12/20/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1928,Sanjay,1928,LMC,Sales,,,Jhajjar Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,5/6/2025,5/6/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1929,ajay,1929,LMC,Sales,,,Jhajjar Showroom,Sales Champion,,Mahindra,Default,Permanent,Male,5/15/2025,5/15/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1933,deepak kumar,1933,LMC,Sales,,,Jhajjar Showroom,sc,,Mahindra,Default,Permanent,Male,8/1/2025,8/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1935,ekta,1935,LMC,Sales,,,Jhajjar Showroom,Sales Champion,,Mahindra,Default,Permanent,Female,8/18/2025,8/18/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1936,Mandeep,1936,LMC,Sales,,,Jhajjar Showroom,Sales Manager,,Mahindra,Default,Permanent,Male,9/5/2025,9/5/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1939,Anup,1939,LMC,Sales,,,Jhajjar Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,10/25/2025,10/25/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1940,Naveen,1940,LMC,Sales,,,Jhajjar Showroom,Sales Consultant,,,Default,Permanent,Male,11/11/2025,11/11/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1941,SHUBHAM,1941,LMC,Sales,,,Jhajjar Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,1/23/2026,1/23/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1943,AMIT,1943,LMC,Sales,,,Jhajjar Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,2/16/2026,2/16/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1944,Parshant,1944,LMC,Sales,,,Jhajjar Showroom,Sales Manager,,Mahindra,Default,Permanent,Male,3/13/2026,3/13/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+1945,Pankaj,1945,LMC,Sales,,,Jhajjar Showroom,Sales Consultant,,Mahindra,Default,Permanent,Male,3/18/2026,3/18/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2201,Manoj,2201,LMC,Service,,,Jhajjar Workshop,General Service Manager,,Mahindra,Default,Permanent,Male,9/1/2020,9/1/2020,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2203,Naveen,2203,LMC,Service,,,Jhajjar Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,10/1/2023,10/1/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2205,Vipin,2205,LMC,Service,,,Jhajjar Workshop,Bodyshop Manager,,Mahindra,Default,Permanent,Male,6/16/2023,6/16/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2206,Jaikumar,2206,LMC,Service,,,Jhajjar Workshop,Parts Incharge,,Mahindra,Default,Permanent,Male,7/1/2023,7/1/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2207,Anil,2207,LMC,Service,,,Jhajjar Workshop,Caretaker,,Mahindra,Default,Permanent,Male,6/17/2023,6/17/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2208,Pankaj,2208,LMC,Service,,,Jhajjar Workshop,Painter,,Mahindra,Default,Permanent,Male,4/1/2022,4/1/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2209,Arvind,2209,LMC,Service,,,Jhajjar Workshop,Denter,,Mahindra,Default,Permanent,Male,4/1/2018,4/1/2018,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2211,Manish,2211,LMC,Service,,,Jhajjar Workshop,Technician,,Mahindra,Default,Permanent,Male,11/18/2023,11/18/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2226,SUNIL,2226,LMC,Service,,,Jhajjar Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,10/18/2024,10/18/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2227,RAKESH,2227,LMC,Service,,,Jhajjar Workshop,Denter,,Mahindra,Default,Permanent,Male,11/11/2024,11/11/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2230,GOVIND,2230,LMC,Service,,,Jhajjar Workshop,Sweeper,,Mahindra,Default,Permanent,Male,12/11/2024,12/11/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2231,RAVI KUMAR,2231,LMC,Service,,,Jhajjar Workshop,Technician,,Mahindra,Default,Permanent,Male,1/20/2025,1/20/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2232,MOHIT KUMAR,2232,LMC,Service,,,Jhajjar Workshop,Technician,,Mahindra,Default,Permanent,Male,2/3/2025,2/3/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2236,SANJEETKUMAR,2236,LMC,Service,,,Jhajjar Workshop,Technician,,,Default,Permanent,Male,5/21/2025,5/21/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2239,SHALU,2239,LMC,Service,,,Jhajjar Workshop,Peon,,Mahindra,Default,Permanent,Male,1/1/1900,1/1/1900,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2242,SUNIL,2242,LMC,Service,,,Jhajjar Workshop,Sweeper,,Mahindra,Default,Permanent,Male,10/23/2025,10/23/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2244,ANUJ,2244,LMC,Service,,,Jhajjar Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,12/17/2025,12/17/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2245,VIKRAM,2245,LMC,Service,,,Jhajjar Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,12/25/2025,12/25/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2246,BIJENDER,2246,LMC,Service,,,Jhajjar Workshop,Denter,,Mahindra,Default,Permanent,Male,2/2/2026,2/2/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2247,RAJBIR,2247,LMC,Service,,,Jhajjar Workshop,Washing Boy,,Mahindra,Default,Permanent,Male,2/3/2026,2/3/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2248,SOMBIR,2248,LMC,Service,,,Jhajjar Workshop,Electrician,,Mahindra,Default,Permanent,Male,2/11/2026,2/11/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2249,SONU,2249,LMC,Service,,,Jhajjar Workshop,Sweeper,,Mahindra,Default,Permanent,Male,3/2/2026,3/2/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2250,VICKY,2250,LMC,Service,,,Jhajjar Workshop,Service Advisor,,Mahindra,Default,Permanent,Male,3/25/2026,3/25/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2251,VICKY,2251,LMC,Service,,,Jhajjar Workshop,Electrician,,Mahindra,Default,Permanent,Male,4/1/2026,4/1/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2615,Ravinder,2615,LMC,Sales,,,Meham,Sales Champion,,Mahindra,Default,Permanent,Male,11/15/2024,11/15/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2619,Deepak,2619,LMC,Sales,,,Meham,sc,,Mahindra,Default,Permanent,Male,4/1/2025,4/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2622,Phoolkunwar,2622,LMC,Sales,,,Meham,Sales Consultant,,Mahindra,Default,Permanent,Male,9/3/2025,9/3/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2623,Amit,2623,LMC,Sales,,,Meham,Sales Champion,,Mahindra,Default,Permanent,Male,7/27/2025,7/27/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2624,Vijay,2624,LMC,Sales,,,Meham,Sales Consultant,,Mahindra,Default,Permanent,Male,10/15/2025,10/15/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2625,Amit,2625,LMC,Sales,,,Meham,Sales Manager,,Mahindra,Default,Permanent,Male,11/10/2025,11/10/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2626,Mohit,2626,MG,Sales,,,MG Showroom,Sales Champion,,MG,Default,Permanent,Male,11/1/2025,11/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2627,Harsh,2627,LMC,Sales,,,Meham,Sales Consultant,,Mahindra,Default,Permanent,Male,12/9/2025,12/9/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2628,anil kumar,2628,LMC,Service,,,Meham,Peon,,Mahindra,Default,Permanent,Male,12/19/2025,12/19/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2806,Neeru,2806,MG,Sales,,,MG Showroom,Customer Relationship Manager,,MG,Default,Permanent,Male,10/7/2021,10/7/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2809,Rajesh,2809,MG,Sales,,,MG Showroom,Sales Champion,,MG,Default,Permanent,Male,7/14/2023,7/14/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2811,Yogesh,2811,MG,Sales,,,MG Showroom,Exchange Evaluator,,MG,Default,Permanent,Male,1/12/2022,1/12/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2828,Hitesh,2828,MG,Sales,,,MG Showroom,Sales Champion,,MG,Default,Permanent,Male,1/1/2025,1/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2836,Akshay,2836,MG,Sales,,,MG Showroom,RM,,MG,Default,Permanent,Male,8/11/2025,8/11/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2837,Vikas,2837,MG,Sales,,,MG Showroom,RM,,MG,Default,Permanent,Male,8/11/2025,8/11/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2838,Preeti,2838,MG,Sales,,,MG Showroom,Receptionist,,MG,Default,Permanent,Male,9/23/2025,9/23/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2839,Sukhdeep,2839,MG,Sales,,,MG Showroom,Sales Manager,,MG,Default,Permanent,Male,9/12/2025,9/12/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+2840,Amit,2840,MG,Sales,,,MG Showroom,Caretaker,,MG,Default,Permanent,Male,4/1/2026,4/1/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3101,Ankur,3101,MG,Service,,,MG Workshop,General Service Manager,,MG,Default,Permanent,Male,8/4/2023,8/4/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3102,Neha,3102,MG,Service,,,MG Workshop,Customer Relationship Manager,,MG,Default,Permanent,Female,10/7/2021,10/7/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3103,Milind,3103,MG,Service,,,MG Workshop,Cotek,,MG,Default,Permanent,Male,12/1/2021,12/1/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3106,Ankush,3106,MG,Service,,,MG Workshop,Technician,,MG,Default,Permanent,Male,11/11/2021,11/11/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3107,Vijay,3107,MG,Service,,,MG Workshop,Store Incharge,,MG,Default,Permanent,Male,9/1/2023,9/1/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3113,Ravinder,3113,MG,Service,,,MG Workshop,Denter,,MG,Default,Permanent,Male,6/12/2023,6/12/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3114,Sahil,3114,MG,Service,,,MG Workshop,Washing Boy,,MG,Default,Permanent,Male,9/25/2023,9/25/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3117,Sonu,3117,MG,Service,,,MG Workshop,Painter,,MG,Default,Permanent,Male,10/14/2021,10/14/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3118,Deepak,3118,MG,Service,,,MG Workshop,Caretaker,,MG,Default,Permanent,Male,8/1/2021,8/1/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3119,Dheeraj,3119,MG,Service,,,MG Workshop,Denter,,MG,Default,Permanent,Male,9/2/2022,9/2/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3123,Ravi,3123,MG,Service,,,MG Workshop,Technician,,MG,Default,Permanent,Male,6/8/2024,6/8/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3125,Satish,3125,MG,Service,,,MG Workshop,Technician,,MG,Default,Permanent,Male,7/23/2024,7/23/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3126,Hariom,3126,MG,Service,,,MG Workshop,Master Job Controlller,,MG,Default,Permanent,Male,8/23/2024,8/23/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3130,Veerpal,3130,MG,Service,,,MG Workshop,Driver,,MG,Default,Permanent,Male,9/20/2024,9/20/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3135,Mohit,3135,MG,Service,,,MG Workshop,Bodyshop Advisor,,MG,Default,Permanent,Male,2/24/2025,2/24/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3136,Sumit,3136,MG,Service,,,MG Workshop,PDI,,MG,Default,Permanent,Male,5/9/2025,5/9/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3141,Rajpal,3141,MG,Service,,,MG Workshop,Washing Boy,,MG,Default,Permanent,Male,7/28/2025,7/28/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3142,Pawan,3142,MG,Service,,,MG Workshop,Technician,,MG,Default,Permanent,Male,8/11/2025,8/11/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3144,Meenakshi,3144,MG,Service,,,MG Workshop,CRE,,MG,Default,Permanent,Female,12/3/2025,12/3/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3145,Manjet,3145,MG,Service,,,MG Workshop,Washing Boy,,MG,Default,Permanent,Male,12/11/2025,12/11/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3148,Anish,3148,MG,Service,,,MG Workshop,Washing Boy,,MG,Default,Permanent,Male,1/27/2026,1/27/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3401,Paramjeet,3401,Reno,Sales,,,Bhiwani,Sales Manager,,Renault,Default,Permanent,Male,4/1/2017,4/1/2017,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3402,Naveen,3402,Reno,Sales,,,Bhiwani,Warranty Incharge,,Renault,Default,Permanent,Male,10/7/2020,10/7/2020,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3406,Monu,3406,Reno,Sales,,,Bhiwani,Sales Champion,,Renault,Default,Permanent,Male,12/1/2023,12/1/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3407,Kuldeep,3407,Reno,Sales,,,Bhiwani,Caretaker,,Renault,Default,Permanent,Male,12/21/2023,12/21/2023,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3410,Madhu,3410,Reno,Sales,,,Bhiwani,Cashier,,Renault,Default,Permanent,Female,11/11/2021,11/11/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3411,Darshana,3411,Reno,Sales,,,Bhiwani,Sweeper,,Renault,Default,Permanent,Male,7/5/2022,7/5/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3413,Sunil,3413,LMC,Service,,,Rohtak Workshop,Bodyshop Manager,,Mahindra,Default,Permanent,Male,2/1/2017,2/1/2017,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3414,Rahul,3414,Reno,Service,,,Bhiwani,Cotek,,Renault,Default,Permanent,Male,6/11/2017,6/11/2017,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3416,Ishwar,3416,Reno,Service,,,Bhiwani,Floor Supervisor,,Renault,Default,Permanent,Male,8/1/2017,8/1/2017,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3417,Sumit,3417,Reno,Service,,,Bhiwani,Electrician,,Renault,Default,Permanent,Male,3/1/2018,3/1/2018,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3418,Anil,3418,Reno,Service,,,Bhiwani,Technician,,Renault,Default,Permanent,Male,11/18/2019,11/18/2019,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3419,Shubham,3419,Reno,Service,,,Bhiwani,Painter,,Renault,Default,Permanent,Male,4/7/2020,4/7/2020,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3421,Surender,3421,Reno,Service,,,Bhiwani,Denter,,Renault,Default,Permanent,Male,6/7/2021,6/7/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3422,Ashok,3422,Reno,Service,,,Bhiwani,Denter,,Renault,Default,Permanent,Male,12/20/2021,12/20/2021,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3424,Pawan,3424,Reno,Service,,,Bhiwani,Parts Incharge,,Renault,Default,Permanent,Male,10/10/2022,10/10/2022,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3427,Pritam,3427,Reno,Sales,,,Jhajjar Showroom,Sales Champion,,Renault,Default,Permanent,Male,1/1/2024,1/1/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3431,Sombir,3431,Reno,Service,,,Bhiwani,Service Advisor,,Renault,Default,Permanent,Male,6/11/2024,6/11/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3433,Rekha,3433,Reno,Service,,,Bhiwani,Customer Relationship Manager,,Renault,Default,Permanent,Female,9/14/2024,9/14/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3434,Shailendra,3434,Reno,Service,,,Bhiwani,Washing Boy,,Renault,Default,Permanent,Male,9/20/2024,9/20/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3436,Mahender,3436,Reno,Service,,,Bhiwani,Sales Champion,,Renault,Default,Permanent,Male,10/1/2024,10/1/2024,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3438,Ramesh,3438,Reno,Service,,,Bhiwani,Sales Champion,,Renault,Default,Permanent,Male,2/3/2025,2/3/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3440,Jatin,3440,Reno,Sales,,,Bhiwani,Sales Champion,,Renault,Default,Permanent,Male,2/1/2025,2/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3444,Naresh,3444,Reno,Service,,,Bhiwani,Sweeper,,Renault,Default,Permanent,Male,4/1/2025,4/1/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3446,Binder,3446,Reno,Service,,,Bhiwani,Bodyshop Advisor,,Renault,Default,Permanent,Male,8/19/2025,8/19/2025,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3451,Jitender,3451,Reno,Sales,,,Jhajjar Showroom,Sales Consultant,,Renault,Default,Permanent,Male,1/11/2026,1/11/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3452,Sahil,3452,Reno,Sales,,,Jhajjar Showroom,Peon,,Renault,Default,Permanent,Male,1/20/2026,1/20/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3453,Rakesh,3453,Reno,Service,,,Bhiwani,Washing Boy,,Renault,Default,Permanent,Male,1/20/2026,1/20/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3454,Yogeshkumar,3454,Reno,Sales,,,Jhajjar Showroom,Sales Consultant,,Renault,Default,Permanent,Male,2/2/2026,2/2/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3455,Sumit,3455,Reno,Sales,,,Bhiwani,Sales Consultant,,Renault,Default,Permanent,Male,2/8/2026,2/8/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3456,Saloni,3456,Reno,Sales,,,Bhiwani,Customer Relationship Manager,,Renault,Default,Permanent,Male,2/16/2026,2/16/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3457,Neetu,3457,Reno,Service,,,Bhiwani,Sweeper,,Renault,Default,Permanent,Female,3/28/2026,3/28/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3607,Amit,3607,MG,Sales,,,MG B.GARH,Sales Consultant,,MG,Default,Permanent,Male,3/9/2026,3/9/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3608,Vishal,3608,MG,Sales,,,MG B.GARH,Sales Consultant,,MG,Default,Permanent,Male,3/13/2026,3/13/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
+3609,Diksha,3609,Reno,Sales,,,MG B.GARH,Receptionist,,Renault,Default,Permanent,Male,2/21/2026,2/21/2026,,,Working,1/1/3000,0,2000-01-01,2025-01-01,Finger or Face or Card or Password
